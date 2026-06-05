@@ -1,0 +1,6 @@
+{
+  "name": "Titan Engineering",
+  "description": "Premium landing page for titanengineering.lk - a forward-thinking civil engineering and sensor-driven smart infrastructure enterprise.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
